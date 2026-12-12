@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>My Watchlist</h1>
+
+{% for show in shows %}
+
+    <div>
+        <h2>{{ show.title }}</h2>
+        <p>Status: {{ show.status }}</p>
+        <p>Rating: {{ show.rating }}</p>
+    </div>
+
+{% else %}
+
+    <p>Your watchlist is empty.</p>
+
+{% endfor %}
+
+{% endblock %}

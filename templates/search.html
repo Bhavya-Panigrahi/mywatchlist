@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% block title %}search{% endblock %}
+
+
+{% block content %}
+<a href="{{ url_for('home') }}">← Back to Home</a>
+<h1>{{ show.title }}</h1>
+
+<img src="{{ show.image }}" height="400px" width="300px" alt="{{ show.title }}">
+
+<p>{{ show.desc }}</p>
+<form action="{{ url_for('add_to_watchlist') }}" method="POST">
+
+    <input
+        type="hidden"
+        name="title"
+        value="{{ show.title }}"
+    >
+
+    <label for="status">Status</label>
+
+    <select name="status" id="status">
+        <option value="Plan to Watch">Plan to Watch</option>
+        <option value="Watching">Watching</option>
+        <option value="Completed">Completed</option>
+        <option value="Dropped">Dropped</option>
+    </select>
+
+
+    <label for="rating">Rating</label>
+
+    <input
+        type="number"
+        name="rating"
+        id="rating"
+        min="0"
+        max="10"
+        step="0.1"
+        placeholder="Rating"
+    >
+
+
+    <button type="submit">
+        Add to Watchlist
+    </button>
+
+</form>
+
+{% endblock %}

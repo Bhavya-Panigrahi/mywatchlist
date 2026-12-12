@@ -1,0 +1,12 @@
+/* Entertainment Tracker Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    margin-bottom: 20px;
+}
