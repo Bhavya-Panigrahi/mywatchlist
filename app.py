@@ -1,6 +1,7 @@
 from flask import Flask, render_template,redirect,request,url_for
 from services.api import desc
 from flask_sqlalchemy import SQLAlchemy
+print("hello")
 app = Flask(__name__)
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///watchlist.db"
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
